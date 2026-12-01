@@ -100,3 +100,12 @@ xichang1
 {Ninja-Shell}
 Local file: <input type="file" name="upload_file"><input type="submit" value="Upload"></form>
 "code":200400,"msg":"params decrypt fail","extras":[]
+<title>WordPress提权工具</title>
+<title>LOGIN - R4PZ</title>
+wpuploader
+Voldemort File Manager
+>File Manager - BorneoXploit</title>
+SHADOW GHOST v2.0</title>
+HUNTER OPS & SERVICE TERMINAL
+File Manager - Bypass</title>
+
