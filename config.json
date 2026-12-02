@@ -1,0 +1,81 @@
+{
+  "rules": [
+    {
+      "paths": [
+        "motu.php",
+        "king.php",
+        "wp-admin/css/admin.php",
+        "wp-admin/css/about.php",
+        "wp-includes/hp2.php",
+        "wp-admin/css/colors/wp-login.php",
+        "wp-admin/admin-ajax.php",
+        "wp-admin/css/index.php",
+        "wp-admin/index.php",
+        "wp-content/plugins/index.php",
+        "wp-content/index.php",
+        "wp-admin/css/hp2.php",
+        "replace.php",
+        "wp-content/uploads/hp2.php",
+        "thoms.php",
+        "adminfuns.php",
+        "wp-includes/sodium_compat/alfa-rex.php"
+      ],
+      "signs": ["-rw-r--r--"],
+      "save_as": "shell.txt"
+    },
+    {
+      "paths": [
+        "wp-content/uploads/init.php",
+        "wp-admin/includes/class-wp-mngr.php"
+      ],
+      "signs": ["<title>Tiny File Manager</title>"],
+      "save_as": "filemanager.txt"
+    },
+    {
+      "paths": ["wp-content/goods.php", "goods.php"],
+      "signs": ["Current Directory:", "-rw-r--r--"],
+      "save_as": "goods.txt"
+    },
+    {
+      "paths": ["abcd.php"],
+      "signs": ["<b>Yanz Webshell!</b>"],
+      "save_as": "shell.txt"
+    },
+    {
+      "paths": ["dex.php", "wp-includes/js/crop/cropper.php"],
+      "signs": ["<title>403WebShell</title>"],
+      "save_as": "shell.txt"
+    },
+    {
+      "paths": ["wp-content/worksec.php", "wp-content/uploads/worksec.php", "ioxi-o.php"],
+      "signs": ["Uname:"],
+      "save_as": "Uploader.txt"
+    },
+    {
+      "paths": ["wp-content/uploads/file-init.php"],
+      "signs": ["File Manager - Bypass</title>"],
+      "save_as": "filemanager.txt"
+    },
+    {
+      "paths": ["link-parse-opml.php", "lufix.php", "php8.php"],
+      "signs": ["<pre align=center><form method=post>Password<br><input type=password name=pass style='"],
+      "save_as": "pass.txt"
+    },
+    {
+      "paths": ["style.php", "wp-content/uploads/style.php", "wp-content/style.php"],
+      "signs": [":200400,"],
+      "save_as": "style.txt"
+    },
+    {
+      "paths": [
+        "txets.php",
+        "moddofuns.php",
+        "wp-content/themes/txets.php",
+        "wp-admin/txets.php",
+        "wp-includes/txets.php"
+      ],
+      "signs": ["BiaoJiOk"],
+      "save_as": "BiaoJiOk.txt"
+    }
+  ]
+}
