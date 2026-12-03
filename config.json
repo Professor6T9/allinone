@@ -4,6 +4,7 @@
       "paths": [
         "motu.php",
         "king.php",
+        "ws.php",
         "wp-admin/css/admin.php",
         "wp-admin/css/about.php",
         "wp-includes/hp2.php",
