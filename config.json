@@ -111,7 +111,6 @@
     {
       "paths": [
         "txets.php",
-        "moddofuns.php",
         "wp-content/themes/txets.php",
         "wp-admin/txets.php",
         "wp-includes/txets.php"
