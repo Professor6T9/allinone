@@ -5,23 +5,31 @@
         "motu.php",
         "king.php",
         "ws.php",
+        "replace.php",
+        "thoms.php",
+        "adminfuns.php",
+        "admin.php",
+        "abcd.php",
+        "wp-content/admin.php",
         "wp-admin/css/admin.php",
         "wp-admin/css/about.php",
         "wp-includes/hp2.php",
+        "wp-admin/css/hp2.php",
+        "wp-content/uploads/hp2.php",
         "wp-admin/css/colors/wp-login.php",
         "wp-admin/admin-ajax.php",
         "wp-admin/css/index.php",
         "wp-admin/index.php",
+        "wp-admin/css/colors/index.php",
         "wp-content/plugins/index.php",
         "wp-content/index.php",
-        "wp-admin/css/hp2.php",
-        "replace.php",
-        "wp-content/uploads/hp2.php",
-        "thoms.php",
-        "adminfuns.php",
+        "wp-admin/js/index.php",
         "wp-includes/sodium_compat/alfa-rex.php"
       ],
-      "signs": ["-rw-r--r--"],
+      "signs": [
+        "-rw-r--r--",
+        "a title=\"Upload files\" href=\"?p=&amp;upload\">"
+      ],
       "save_as": "BackDoorShell.txt"
     },
     {
@@ -29,32 +37,52 @@
         "wp-content/uploads/init.php#admin@admin@123",
         "wp-admin/includes/class-wp-mngr.php#admin@admin@123"
       ],
-      "signs": ["<title>Tiny File Manager</title>"],
+      "signs": [
+        "<title>Tiny File Manager</title>"
+      ],
       "save_as": "PassWordShell.txt.txt"
     },
     {
-      "paths": ["wp-content/goods.php", "goods.php"],
-      "signs": ["Current Directory:", "-rw-r--r--"],
+      "paths": [
+        "wp-content/goods.php",
+        "wp-admin/css/colors/goods.php",
+        "goods.php"
+      ],
+      "signs": [
+        "Current Directory:",
+        "-rw-r--r--"
+      ],
       "save_as": "BackDoorShell.txt"
     },
     {
-      "paths": ["abcd.php"],
-      "signs": ["<b>Yanz Webshell!</b>"],
+      "paths": [
+        "dex.php",
+        "wp-includes/js/crop/cropper.php"
+      ],
+      "signs": [
+        "<title>403WebShell</title>",
+        "-rw-r--r--"
+      ],
       "save_as": "BackDoorShell.txt"
     },
     {
-      "paths": ["dex.php", "wp-includes/js/crop/cropper.php"],
-      "signs": ["<title>403WebShell</title>", "-rw-r--r--"],
-      "save_as": "BackDoorShell.txt"
-    },
-    {
-      "paths": ["wp-content/worksec.php", "wp-content/uploads/worksec.php", "ioxi-o.php"],
-      "signs": ["Uname:"],
+      "paths": [
+        "wp-content/worksec.php",
+        "wp-content/uploads/worksec.php",
+        "ioxi-o.php"
+      ],
+      "signs": [
+        "Uname:"
+      ],
       "save_as": "Uploader.txt"
     },
     {
-      "paths": ["wp-content/uploads/file-init.php"],
-      "signs": ["File Manager - Bypass</title>"],
+      "paths": [
+        "wp-content/uploads/file-init.php"
+      ],
+      "signs": [
+        "File Manager - Bypass</title>"
+      ],
       "save_as": "BackDoorShell.txt"
     },
     {
@@ -63,12 +91,20 @@
         "lufix.php#lufix",
         "php8.php#xleet"
       ],
-      "signs": ["<pre align=center><form method=post>Password<br><input type=password name=pass style='"],
+      "signs": [
+        "<pre align=center><form method=post>Password<br><input type=password name=pass style='"
+      ],
       "save_as": "PassWordShell.txt"
     },
     {
-      "paths": ["style.php", "wp-content/uploads/style.php", "wp-content/style.php"],
-      "signs": [":200400,"],
+      "paths": [
+        "style.php",
+        "wp-content/uploads/style.php",
+        "wp-content/style.php"
+      ],
+      "signs": [
+        ":200400,"
+      ],
       "save_as": "style.txt"
     },
     {
@@ -79,7 +115,9 @@
         "wp-admin/txets.php",
         "wp-includes/txets.php"
       ],
-      "signs": ["BiaoJiOk"],
+      "signs": [
+        "BiaoJiOk"
+      ],
       "save_as": "BiaoJiOk.txt"
     }
   ]
