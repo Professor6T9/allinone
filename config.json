@@ -25,6 +25,7 @@
         "wp-content/index.php",
         "wp-admin/js/index.php",
         "wp-content/uploads/xmlpc.php",
+        "file2.php#tabFM",
         "wp-includes/sodium_compat/alfa-rex.php"
       ],
       "signs": [
