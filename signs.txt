@@ -108,4 +108,4 @@ Voldemort File Manager
 SHADOW GHOST v2.0</title>
 HUNTER OPS & SERVICE TERMINAL
 File Manager - Bypass</title>
-
+<form action="" method="post" enctype="multipart/form-data" name="uploader" id="uploader"><input type="file" name="file" size="50"><input name="_upl" type="submit" id="_upl" value="Upload"></form>
