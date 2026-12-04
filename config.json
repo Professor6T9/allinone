@@ -24,6 +24,7 @@
         "wp-content/plugins/index.php",
         "wp-content/index.php",
         "wp-admin/js/index.php",
+        "wp-content/uploads/xmlpc.php",
         "wp-includes/sodium_compat/alfa-rex.php"
       ],
       "signs": [
