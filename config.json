@@ -10,6 +10,8 @@
         "adminfuns.php",
         "admin.php",
         "sm.php",
+        "connects.php",
+        "wp-content/connects.php",
         "wp-content/admin.php",
         "wp-admin/css/admin.php",
         "wp-admin/css/about.php",
