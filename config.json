@@ -11,6 +11,7 @@
         "admin.php",
         "sm.php",
         "connects.php",
+        "wp-content/xox.php",
         "wp-content/adminfuns.php",
         "wp-content/connects.php",
         "wp-content/admin.php",
