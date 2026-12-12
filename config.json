@@ -5,12 +5,13 @@
         "motu.php",
         "king.php",
         "ws.php",
-        "replace.php",
+        "autoload_classmap.php",
         "thoms.php",
         "adminfuns.php",
         "admin.php",
         "sm.php",
         "connects.php",
+        "wp-includes/SimplePie/index.php",
         "wp-content/xox.php",
         "wp-content/adminfuns.php",
         "wp-content/connects.php",
@@ -27,10 +28,7 @@
         "wp-admin/css/colors/index.php",
         "wp-content/plugins/index.php",
         "wp-content/index.php",
-        "wp-admin/js/index.php",
-        "wp-content/uploads/xmlpc.php",
-        "file2.php#tabFM",
-        "wp-includes/sodium_compat/alfa-rex.php"
+        "wp-admin/js/index.php"
       ],
       "signs": [
         "-rw-r--r--",
@@ -75,6 +73,7 @@
       "paths": [
         "wp-content/worksec.php",
         "wp-content/uploads/worksec.php",
+        "wp-content/mu-plugins/load-styles.php",
         "ioxi-o.php"
       ],
       "signs": [
