@@ -1,4 +1,11 @@
-# TIER 1
+# OtherPass.txt — Extended password patterns
+# Placeholders: {u}, {u_rev}, {u_upper}, {u_lower}, {u_cap}, {u_last}, {domain}, {sub}
+# Lines starting with # are skipped by splitLines()
+# Each pattern must be on its own line (no inline comments)
+# Duplicate with top5pass.txt removed (seenCreds map also dedupes)
+# ============================================================
+# TIER 1 — Common passwords (global top list)
+# ============================================================
 123456
 123456789
 12345678
@@ -76,7 +83,11 @@ iloveyou123
 Iloveyou1!
 123456a
 a123456
-# TIER 2 — Username-based pattern expansion (high value per user)
+pass
+007
+# ============================================================
+# TIER 2 — Username-based pattern expansion
+# ============================================================
 {u}1
 {u}2024
 {u}2025
@@ -110,7 +121,13 @@ a123456
 {u}{u}
 {u}12
 {u}01
-# TIER 3 — WordPress admin variants (all combinations)
+{u}00
+{u}@1
+{u}!
+{u}@pass
+# ============================================================
+# TIER 3 — WordPress admin variants
+# ============================================================
 admin123
 admin@123
 admin1234
@@ -168,7 +185,9 @@ motdepasse
 demo
 test
 Test1234
+# ============================================================
 # TIER 4 — Domain patterns
+# ============================================================
 {domain}
 {domain}123
 {domain}@123
@@ -200,7 +219,9 @@ Test1234
 {domain}2026
 {domain}2027
 {domain}pass
-# TIER 5 — Leak-specific 
+# ============================================================
+# TIER 5 — Leak-specific (real breach data)
+# ============================================================
 r007p455w0rd
 r007p4S5w0rd
 r007p455w0rd__
@@ -257,7 +278,9 @@ Team7A@HethongPBN2025
 5eBC68F6FF
 Sbservice@47?
 M@r%!c0[2014
+# ============================================================
 # TIER 6 — Subdomain patterns
+# ============================================================
 {sub}
 {sub}123
 {sub}@123
@@ -289,7 +312,9 @@ M@r%!c0[2014
 {sub}2026
 {sub}2027
 {sub}pass
+# ============================================================
 # TIER 7 — Case variants + reverse/last-char
+# ============================================================
 {u_upper}
 {u_upper}123
 {u_upper}@123
@@ -318,7 +343,9 @@ M@r%!c0[2014
 {u_last}
 {u_last}123
 {u_last}@123
+# ============================================================
 # TIER 8 — Extended common (abc/aaa/repeated)
+# ============================================================
 abc123
 abcd1234
 abcdef
@@ -365,7 +392,9 @@ qwertyuiop123
 qwertyuiop1234
 asdfghjkl123
 zxcvbnm123
+# ============================================================
 # TIER 9 — Keyboard walks + variants
+# ============================================================
 qwerty123
 qwerty1
 qwerty12
@@ -413,7 +442,9 @@ a1b2c3
 qwaszx
 zxcasd
 asdzxc
-# TIER 10 — Numeric sequences (excluding ones in top5pass.txt)
+# ============================================================
+# TIER 10 — Numeric sequences
+# ============================================================
 111111
 000000
 121212
