@@ -2,7 +2,6 @@
 # Placeholder: {u} = username (lowercase)
 # Lines starting with # are skipped by splitLines()
 # Each pattern must be on its own line (no inline comments)
-
 {u}
 {u}123
 {u}@123
