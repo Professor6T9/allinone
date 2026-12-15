@@ -3,3 +3,6 @@
 {u}@123
 {u}1234
 password
+admin
+wordpress
+P@ssw0rd
