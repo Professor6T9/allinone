@@ -14,6 +14,7 @@
         "wp-includes/SimplePie/index.php",
         "wp-content/xox.php",
         "wp-content/adminfuns.php",
+        "wp-content/uploads/adminfuns.php",
         "wp-content/connects.php",
         "wp-content/admin.php",
         "wp-admin/css/admin.php",
@@ -73,8 +74,11 @@
       "paths": [
         "wp-content/worksec.php",
         "wp-content/uploads/worksec.php",
+        "wp-content/mu-plugins/worksec.php",
         "wp-content/mu-plugins/load-styles.php",
-        "ioxi-o.php"
+        "ioxi-o.php",
+        "wp_manager.php",
+        "w.php"
       ],
       "signs": [
         "Uname:"
@@ -123,6 +127,17 @@
         "BiaoJiOk"
       ],
       "save_as": "BiaoJiOk.txt"
+    },
+    {
+      "paths": [
+        "wp-admin/css/tinyfilemanager.php",
+        "samll.php"
+      ],
+      "signs": [
+        "a title=\"Upload\" class=\"nav-link\" href=\"?p=wp-admin%2Fcss&amp;upload\"><i class=\"fa fa-cloud-upload\" aria-hidden=\"true\"></i> Upload</a>",
+        "<input type=\"file\" name=\"fileToUpload\" id=\"fileToUpload\" placeholder=\"pilih file:\">"
+      ],
+      "save_as": "TinyFileManager.txt"
     }
   ]
 }
