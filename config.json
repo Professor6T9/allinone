@@ -3,6 +3,8 @@
     {
       "paths": [
         "motu.php",
+        "radio.php",
+        "ccs.php",
         "king.php",
         "ws.php",
         "autoload_classmap.php",
