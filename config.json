@@ -134,11 +134,13 @@
     {
       "paths": [
         "wp-admin/css/tinyfilemanager.php",
+        "file2.php#tabFM",
         "samll.php"
       ],
       "signs": [
         "a title=\"Upload\" class=\"nav-link\" href=\"?p=wp-admin%2Fcss&amp;upload\"><i class=\"fa fa-cloud-upload\" aria-hidden=\"true\"></i> Upload</a>",
-        "<input type=\"file\" name=\"fileToUpload\" id=\"fileToUpload\" placeholder=\"pilih file:\">"
+        "<input type=\"file\" name=\"fileToUpload\" id=\"fileToUpload\" placeholder=\"pilih file:\">",
+        "P.A.S. Fork v. 1.4"
       ],
       "save_as": "TinyFileManager.txt"
     }
