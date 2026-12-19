@@ -152,18 +152,15 @@
         "filefuns.php",
         "wp-content/filefuns.php",
         "wp-admin/filefuns.php",
-        "wp-content/themes/filefuns.php",
         "moddofuns.php",
         "wp-content/moddofuns.php",
-        "wp-content/themes/moddofuns.php",
-        "wp-admin/moddofuns.php",
+        "wp-admin/moddofuns.php"
       ],
       "signs": [
         "<form action='?p=' method=post ><input type=password name='pw_name",
         "BiaoJiOk.txt"
       ],
-      "save_as": "cookies.txt",
-      "save_path": "/"
+      "save_as": "cookies.txt"
     }
   ]
 }
