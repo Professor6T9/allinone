@@ -113,8 +113,8 @@
         "moddofuns.php",
         "wp-content/moddofuns.php",
         "wp-admin/moddofuns.php",
-        "/wp-content/uploads/moddofuns.php",
-        "/wp-content/uploads/filefuns.php"
+        "wp-content/uploads/moddofuns.php",
+        "wp-content/uploads/filefuns.php"
       ],
       "signs": [
         "<form action='?p=' method=post ><input type=password name='pw_name",
